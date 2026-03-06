@@ -1,0 +1,5 @@
+{
+  "name": "每日健康記錄",
+  "description": "一個簡潔的繁體中文健康小工具，用於記錄每日體重（支援自動扣除衣物重）與體溫。",
+  "requestFramePermissions": []
+}
